@@ -98,7 +98,7 @@ def custom_vocab(detic_predictor, classes):
 
 
 if __name__ == "__main__":
-    predictor = DETIC_predictor(classes=["walking cane", "ball", "hockey stick"])
+    predictor = DETIC_predictor(classes=["brown_walking_cane", "ball", "hockey_stick", "black_crowbar", "blue_crowbar", "selfie_stick", "black_curtain_hanger", "pink_shepherd_cane", "black_yoga_stick"])
     # predictor = FasterRCNN_predictor()
     thing_classes = predictor.metadata.thing_classes
 
